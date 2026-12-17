@@ -1,0 +1,2 @@
+cd /d "C:\Users\shaik\OneDrive\Desktop\AutoPartsPro-main\backend"
+.venv\Scripts\python.exe run.py

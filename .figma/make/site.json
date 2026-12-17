@@ -1,0 +1,10 @@
+{
+  "description": "Manage an auto parts shop with barcode-based inventory, fast POS billing, product compatibility search, and business analytics for owners and staff.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
